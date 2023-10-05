@@ -1,4 +1,4 @@
-## Pre-built images used for build, app and pytest which are hosted in dockerhub
+Pre-built images used for build, app and pytest which are hosted in dockerhub
 ### Build Stage (manojmanivannan18/python-hellomaven:build) [used in build phase in GITLAB ci]
 ```
 FROM openjdk:14-jdk-slim
