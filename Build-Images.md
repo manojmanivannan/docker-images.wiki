@@ -1,5 +1,6 @@
 Pre-built images used for build, app and pytest which are hosted in dockerhub
-### Build Stage (manojmanivannan18/python-hellomaven:build) [used in build phase in GITLAB ci]
+### Build Stage 
+(manojmanivannan18/python-hellomaven:build) [used in build phase in GITLAB ci]
 ```
 FROM openjdk:14-jdk-slim
 MAINTAINER MANOJMANIVANNAN
@@ -12,7 +13,8 @@ RUN echo 'export M2_HOME=/opt/apache-maven-3.6.3/' >> ~/.bashrc
 RUN echo 'export PATH=$PATH:$M2_HOME/bin' >> ~/.bashrc
 RUN echo 'export TERM=dumb' >> ~/.bashrc
 ```
-### Test Stage (manojmanivannan18/python-hellomaven:pytest) [used in test phase in GITLAB ci]
+### Test Stage 
+(manojmanivannan18/python-hellomaven:pytest) [used in test phase in GITLAB ci]
 ```
 FROM manojmanivannan18/python-hellomaven:build
 MAINTAINER MANOJMANIVANNAN
